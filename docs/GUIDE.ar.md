@@ -2,7 +2,7 @@
 
 # دليل الاستخدام
 
-العربية · [English](GUIDE.en.md) · [الرجوع للـ README](../README.ar.md)
+العربية · [English](GUIDE.en.md) · [الرجوع للـ README](../README.md)
 
 ## ١. التشغيل
 
