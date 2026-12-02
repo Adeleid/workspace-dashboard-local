@@ -1,0 +1,7 @@
+{
+  "Projects": [{ "project_name": "Brand", "status_note": "Logo and colors", "owner_notes": "" }],
+  "Decisions": [{ "decision_id": "D001", "project_id": "ALL", "date": "2026-11-03", "decision": "Approved is set only on explicit confirmation", "source": "Kickoff" }],
+  "Tasks": [{ "task_id": "T001", "project_id": "P01", "title": "Collect feedback", "status": "Open", "notes": "" }],
+  "Prompts": [{ "prompt_id": "PR001", "project_id": "P01", "date": "2026-11-08", "asset_id": "", "prompt_text": "Minimal geometric logo mark" }],
+  "Conversations": [{ "conv_id": "C001", "source": "Notes", "message_count": "10", "date_from": "2026-11-01", "date_to": "2026-11-07", "drive_file": "", "notes": "Kickoff" }]
+}
