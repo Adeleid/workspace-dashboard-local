@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/images/social-preview.png" alt="Workspace Dashboard" width="860">
-
 # لوحة مساحة العمل (Workspace Dashboard)
 
 **تصفّح فولدر مشاريعك زي تطبيق مرتب: معرض، إصدارات، ملاحظات وبحث. محلي، خاص، وعربي أولًا.**
@@ -12,6 +10,8 @@
 ![Local first](https://img.shields.io/badge/local--first-no%20server%20%7C%20no%20upload-2a2176)
 ![RTL](https://img.shields.io/badge/Arabic-RTL%20ready-a78bfa)
 ![Single file](https://img.shields.io/badge/runs%20from-one%20HTML%20file-555)
+
+<img src="docs/images/social-preview.png" alt="Workspace Dashboard" width="860">
 
 </div>
 
