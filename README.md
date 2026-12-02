@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/dashboard-ar.png" alt="لوحة المشاريع - Projects Dashboard" width="860">
+<img src="docs/images/social-preview.png" alt="Workspace Dashboard" width="860">
 
 # لوحة مساحة العمل (Workspace Dashboard)
 
