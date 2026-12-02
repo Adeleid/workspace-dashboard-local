@@ -17,6 +17,8 @@
 
 <div dir="rtl">
 
+> **مصنوعة لمساحات عمل Instinct.** هذه اللوحة مصممة لعرض أرشيف المشاريع الذي يبنيه Instinct (المساعد الذكي) لمستخدمه: ملف `workspace-index.json` ومجلد المشروع (المشاريع، الإصدارات، الملاحظات، البرومبتات، المحادثات). وهي موجهة لمن يعمل مع Instinct على أكثر من مشروع في نفس الوقت. الهدف أرشيف محلي منظم ودائم يفصل ملفات كل مشروع وإصداراته وملاحظاته ومحادثاته، فلا تتداخل المواضيع ولا تضيع البيانات مع الوقت وتراكم العمل. تعمل محلياً من مجلد على جهازك وبدون خادم. مشروع مستقل ومفتوح المصدر، وليس منتجاً رسمياً من Instinct.
+
 ## بيعمل إيه
 
 اللوحة بتحوّل أي فولدر فيه ملفات مشاريع (تصميمات، صور، فيديو، PDF، مستندات) إلى لوحة منظمة. تختار الفولدر من المتصفح، والتطبيق يقسّم الملفات على مشاريع، ويعرض معاينة الصور والفيديو، ويتابع الإصدارات (`v1`، `v2`، `v3`)، ويوضح حالة كل ملف (مسودة، الأحدث، نهائي، معتمد)، ويبحث في كل حاجة.
@@ -201,6 +203,8 @@ docs/              أدلة الاستخدام والصور
 </div>
 
 <a id="english"></a>
+
+> **Made for Instinct workspaces.** This dashboard is built to display the project archive that Instinct, the AI assistant, builds for a user: the `workspace-index.json` file and the project folder (projects, versions, notes, prompts, conversations). It is meant for people who work with Instinct on several projects at the same time. The goal is a durable, organized, local archive that keeps each project's files, versions, notes and conversations separate, so topics do not mix and nothing gets lost over time as work piles up. It runs locally from a folder on your computer, with no server. It is an independent open-source project, not an official Instinct product.
 
 ## What it does
 
